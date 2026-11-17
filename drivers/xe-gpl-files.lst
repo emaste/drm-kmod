@@ -1,0 +1,4 @@
+Kconfig Kconfig.debug Kconfig.profile
+Makefile tests/Makefile
+tests/xe_args_test.c tests/xe_live_test_mod.c tests/xe_pci_test.c tests/xe_rtp_test.c tests/xe_test_mod.c tests/xe_wa_test.c
+xe_pt_walk.c xe_pt_walk.h xe_trace.c xe_trace.h xe_trace_bo.c xe_trace_bo.h xe_trace_guc.c xe_trace_guc.h xe_trace_lrc.c xe_trace_lrc.h xe_vsec.c xe_vsec.h
